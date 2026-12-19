@@ -1,6 +1,6 @@
 <header class="header">
   <div class="header__inner">
-    <a href="index.html" class="logo" aria-label="Absolut POS home">
+    <a href="index.html" class="logo" aria-label="Absolut POS, на главную">
       <picture>
         <source
           srcset="/src/assets/icons/logo-mobile.svg"
@@ -12,35 +12,43 @@
       </picture>
     </a>
     <div class="header__overlay" id="overlay">
-      <nav class="header__nav" id="main-nav" aria-label="Main navigation">
+      <nav class="header__nav" id="main-nav" aria-label="Главное меню">
         <ul class="header__nav-list">
           <li class="header__nav-item">
-            <a href="index.html#product" class="header__nav-link">Overview</a>
+            <a href="index.html#product" class="header__nav-link">О системе</a>
           </li>
           <li class="header__nav-item">
-            <a href="index.html#business-types" class="header__nav-link">Businesses</a>
+            <a href="index.html#business-types" class="header__nav-link">Кому подойдёт</a>
           </li>
           <li class="header__nav-item">
-            <a href="pricing.html#hardware" class="header__nav-link">Hardware</a>
+            <a href="pricing.html#hardware" class="header__nav-link">Оборудование</a>
           </li>
           <li class="header__nav-item">
-            <a href="pricing.html" class="header__nav-link">Pricing</a>
+            <a href="pricing.html" class="header__nav-link">Цены</a>
           </li>
           <li class="header__nav-item">
-            <a href="plans.html" class="header__nav-link">Compare plans</a>
+            <a href="plans.html" class="header__nav-link">Сравнить тарифы</a>
           </li>
         </ul>
       </nav>
     </div>
     <div class="header__buttons">
-      <a href="#enquiry" class="header__free-start-btn btn btn--white">Try the demo</a>
+      <a
+        href="{{languageHref}}"
+        class="header__lang"
+        hreflang="en"
+        lang="en"
+        aria-label="EN, English version"
+        >EN</a
+      >
+      <a href="#enquiry" class="header__free-start-btn btn btn--white">Демо</a>
     </div>
     <button
       class="header__burger-button burger-button visible-laptop"
       id="burger-btn"
       type="button"
       aria-controls="overlay"
-      aria-label="Open menu"
+      aria-label="Открыть меню"
       aria-expanded="false"
     >
       <span class="burger-button__line" aria-hidden="true"></span>

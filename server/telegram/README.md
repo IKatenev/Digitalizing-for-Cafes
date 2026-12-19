@@ -38,7 +38,7 @@ An ignored `.env.development.local` can enable live mode with `http://127.0.0.1:
 
 ## Contract and failure behaviour
 
-Request fields: `name`, `email`, `phone`, `agreement: true`, `website: ""`. UK national and international phone formats are normalised before forwarding. The endpoint validates inputs independently of the browser, caps the body at 4 KiB, rejects the honeypot and requires an allowed Origin.
+Request fields: `name`, `email`, `phone`, `agreement: true`, `website: ""` and optional `locale` (`"en"` by default, or `"ru"`). UK phone formats are accepted by default and Russian ones for `"ru"`; both are normalised before forwarding. The endpoint validates inputs independently of the browser, caps the body at 4 KiB, rejects the honeypot and requires an allowed Origin.
 
 Cloudflare rate-limit bindings cap traffic at 5 requests per minute per hashed connecting IP and 30 per minute per Cloudflare location for this Worker. These limits are approximate and IP limits may affect users sharing a network. CORS is not authentication or complete bot protection. Add stronger challenge/authentication controls if the service becomes a spam target.
 

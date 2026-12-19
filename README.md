@@ -2,7 +2,7 @@
 
 A responsive marketing website for a café and retail point-of-sale product, implemented from a Figma design with **HTML, SCSS and vanilla JavaScript**.
 
-**[View live demo](https://ikatenev.github.io/Digitalizing-for-Cafes/)** · [Pricing & hardware](https://ikatenev.github.io/Digitalizing-for-Cafes/pricing.html) · [Compare plans](https://ikatenev.github.io/Digitalizing-for-Cafes/plans.html)
+**[View live demo](https://ikatenev.github.io/Digitalizing-for-Cafes/en/)** · [Pricing & hardware](https://ikatenev.github.io/Digitalizing-for-Cafes/en/pricing.html) · [Compare plans](https://ikatenev.github.io/Digitalizing-for-Cafes/en/plans.html)
 
 ## Preview
 
@@ -23,6 +23,8 @@ The project covers three connected pages:
 | **Overview**           | Hero section, product benefits, business categories and calls to action. |
 | **Pricing & hardware** | Product-related content, hardware and pricing sections.                  |
 | **Compare plans**      | Feature comparisons and interactive plan selection on smaller screens.   |
+
+Each page is available in Russian (the default, at the site root) and in English under [`/en/`](https://ikatenev.github.io/Digitalizing-for-Cafes/en/), with a language switch in the header.
 
 ## Frontend features
 
@@ -65,7 +67,7 @@ npm run dev
 The development server uses `http://127.0.0.1:5173/Digitalizing-for-Cafes/`.
 
 ```bash
-npm run build           # Build the three-page site into dist/
+npm run build           # Build the site into dist/
 npm run preview         # Preview the production build
 npm run lint            # Check JavaScript and SCSS
 npm run format:check    # Check formatting
@@ -79,8 +81,9 @@ For browser tests, install Playwright's browser binaries using `npx playwright i
 ## Project structure
 
 ```text
-index.html, pricing.html, plans.html   Main website pages
-partials/                              Shared HTML sections
+index.html, pricing.html, plans.html   Main website pages (Russian)
+en/                                    English versions of the pages
+partials/ru/, partials/en/             Shared HTML sections in Russian and English
 src/scss/                              Styles, components and page entries
 src/js/modules/                        JavaScript interactions
 vite-plugins/                          Build-time HTML includes

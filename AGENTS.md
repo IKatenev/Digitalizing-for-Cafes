@@ -1,6 +1,6 @@
 # Digitalizing-for-Cafes
 
-Multi-page British English landing site for a cafe POS system. Built with **Vite + SCSS + vanilla JS**.
+Multi-page landing site in Russian (default) and British English for a cafe POS system. Built with **Vite + SCSS + vanilla JS**.
 
 ## Quick start
 
@@ -23,9 +23,10 @@ There is no typecheck step (vanilla JS).
 
 ## Architecture
 
-- **Entrypoint**: `src/js/main.js` — imports shared SCSS and initialises feature modules
+- **Entrypoint**: `src/js/main.js` — initialises feature modules
 - **Shared HTML**: `partials/`; nested includes are checked at build time.
-- **Page CSS**: `src/scss/entries/`; shared styles remain in `main.scss`.
+- **Languages**: Russian is the default (root `*.html`, `partials/ru/`); English mirrors it in `en/*.html` and `partials/en/`; change both. `partials/head.html` is shared. Metadata and form texts live in `vite.config.js`, script messages in `src/js/modules/messages.js`.
+- **Page CSS**: `src/scss/entries/`; shared styles remain in `main.scss`; `partials/head.html` links `main.scss` first.
 - **Backend**: `server/telegram/`, a separately deployed Cloudflare Worker; demo forms do not send data.
 - **CSS**: SCSS with BEM, structured as: `abstracts` → `base` → `layouts` → `components` → `utilities`, with page styles loaded through separate entry points (order enforced in `src/scss/main.scss`)
 - **JS**: `src/js/modules/` — one file per feature (e.g. `burger-button.js`)

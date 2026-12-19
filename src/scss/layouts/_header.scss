@@ -121,6 +121,15 @@
 
   &__buttons {
     @include flex-center;
+
+    gap: rem(4);
+  }
+
+  &__lang {
+    @include flex-center;
+    @include square(rem(44));
+
+    font-weight: 500;
   }
 
   svg {

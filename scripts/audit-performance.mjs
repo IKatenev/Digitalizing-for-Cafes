@@ -11,10 +11,17 @@ const server = process.env.AUDIT_BASE_URL ? null : await preview({ preview: { op
 await mkdir("reports/lighthouse", { recursive: true });
 const summary = [];
 try {
-  for (const file of ["index.html", "pricing.html", "plans.html"]) {
+  for (const file of [
+    "index.html",
+    "pricing.html",
+    "plans.html",
+    "en/index.html",
+    "en/pricing.html",
+    "en/plans.html",
+  ]) {
     const results = [];
     for (let run = 1; run <= runs; run++) {
-      const output = `reports/lighthouse/${file.replace(".html", "")}-${desktop ? "desktop" : "mobile"}-${run}.json`;
+      const output = `reports/lighthouse/${file.replace(".html", "").replace("/", "-")}-${desktop ? "desktop" : "mobile"}-${run}.json`;
       const args = [
         fileURLToPath(new URL("../node_modules/lighthouse/cli/index.js", import.meta.url)),
         new URL(file, baseUrl).href,

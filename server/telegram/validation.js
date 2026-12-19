@@ -1,8 +1,12 @@
-export function normalisePhone(value) {
+export function normalisePhone(value, locale = "en") {
   if (typeof value !== "string" || !/^[+\d\s().-]{1,30}$/.test(value)) {
     return "";
   }
-  const national = value.replace(/[\s().-]/g, "").replace(/^(?:\+44|0044)0?/, "0");
+  const compact = value.replace(/[\s().-]/g, "");
+  if (locale === "ru") {
+    return /^(?:\+7|7|8)[3489]\d{9}$/.test(compact) ? `+7${compact.slice(-10)}` : "";
+  }
+  const national = compact.replace(/^(?:\+44|0044)0?/, "0");
   return /^0[12378]\d{8,9}$/.test(national) ? `+44${national.slice(1)}` : "";
 }
 
@@ -12,7 +16,7 @@ export function validateEnquiry(data) {
   }
   const name = typeof data.name === "string" ? data.name.trim() : "";
   const email = typeof data.email === "string" ? data.email.trim() : "";
-  const phone = normalisePhone(data.phone);
+  const phone = normalisePhone(data.phone, data.locale);
   if (
     !name ||
     name.length > 100 ||

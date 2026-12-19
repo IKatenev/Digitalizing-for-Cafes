@@ -1,0 +1,78 @@
+<section class="form" id="enquiry">
+  <div class="form__inner">
+    <div class="form__info">
+      <p class="section-label">Следующий шаг ↗</p>
+      <h2 class="form__title">Узнайте, подойдёт ли вам Absolut POS</h2>
+      <p class="form__desc">{{formDescription}}</p>
+      <p class="form__privacy" id="privacy-notice">{{privacyText}}</p>
+      <div class="form__decoration" aria-hidden="true">
+        <span>Продажи</span><span>Склад</span><span>Аналитика ↗</span>
+      </div>
+    </div>
+    <form class="form__fields" data-endpoint="{{formEndpoint}}" novalidate>
+      <noscript><p class="form__message">Чтобы отправить форму, включите JavaScript.</p></noscript>
+      <div class="form__row form__row--dual">
+        <label class="form__field form__field--phone">
+          <input
+            type="tel"
+            autocomplete="tel"
+            aria-label="Номер телефона"
+            name="phone"
+            id="phone"
+            maxlength="30"
+            placeholder="Телефон"
+            required
+          />
+        </label>
+        <label class="form__field">
+          <input
+            type="email"
+            autocomplete="email"
+            aria-label="Email"
+            name="email"
+            id="email"
+            maxlength="254"
+            placeholder="Email"
+            required
+          />
+        </label>
+      </div>
+
+      <div class="form__row">
+        <label class="form__field">
+          <input
+            type="text"
+            autocomplete="name"
+            aria-label="Ваше имя"
+            name="name"
+            id="name"
+            maxlength="100"
+            placeholder="Ваше имя"
+            required
+          />
+        </label>
+      </div>
+
+      <div class="form__honeypot" aria-hidden="true">
+        <label class="form__field">
+          <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="form__row form__row--bottom">
+        <label class="form__checkbox">
+          <input type="checkbox" name="agreement" id="agreement" required />
+          <span class="form__checkmark" aria-hidden="true"></span>
+          <span class="form__checkbox-text">
+            Даю согласие на обработку персональных данных по условиям
+            <a href="#privacy-notice">политики</a>
+          </span>
+        </label>
+        <button class="form__submit btn" type="submit" disabled>
+          <span class="form__submit-text">{{submitLabel}}</span>
+          <span class="form__submit-loader" hidden>Отправляем…</span>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>

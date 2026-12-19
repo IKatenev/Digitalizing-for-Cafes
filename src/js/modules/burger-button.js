@@ -1,3 +1,5 @@
+import messages from "./messages.js";
+
 export function initBurger() {
   const button = document.getElementById("burger-btn");
   const overlay = document.getElementById("overlay");
@@ -7,7 +9,7 @@ export function initBurger() {
   const mobile = window.matchMedia("(width <= 90.06125rem)");
   const setOpen = (open, restoreFocus = false) => {
     button.setAttribute("aria-expanded", String(open));
-    button.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    button.setAttribute("aria-label", open ? messages.closeMenu : messages.openMenu);
     button.classList.toggle("is-active", open);
     overlay.classList.toggle("is-active", open);
     overlay.inert = mobile.matches && !open;

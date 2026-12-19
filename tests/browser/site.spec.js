@@ -1,6 +1,13 @@
 import { test, expect } from "@playwright/test";
 
-const pages = ["index.html", "pricing.html", "plans.html"];
+const pages = [
+  "index.html",
+  "pricing.html",
+  "plans.html",
+  "en/index.html",
+  "en/pricing.html",
+  "en/plans.html",
+];
 
 test.beforeEach(async ({ page }) => {
   await page.route("**/enquiry", (route) =>
@@ -14,6 +21,8 @@ test.beforeEach(async ({ page }) => {
 });
 
 for (const file of pages) {
+  const russian = !file.startsWith("en/");
+
   test(`${file}: production assets, metadata, navigation and demo form`, async ({
     page,
     request,
@@ -27,8 +36,15 @@ for (const file of pages) {
       }
     });
     await page.goto(file);
-    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.locator("html")).toHaveAttribute("lang", russian ? "ru" : "en");
+    await expect(page.locator(".header__lang")).toHaveAttribute(
+      "href",
+      russian ? `en/${file}` : `../${file.slice(3)}`,
+    );
     await expect(page.locator("h1")).toHaveCSS("font-weight", "500");
+    if (file.endsWith("index.html")) {
+      await expect(page.locator(".hero--home")).toHaveCSS("display", "grid");
+    }
     await page.evaluate(async () => {
       document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
         img.loading = "eager";
@@ -54,14 +70,14 @@ for (const file of pages) {
       expect(response.ok()).toBe(true);
       expect(response.headers()["content-type"]).toContain("font/woff2");
     }
-    const expectedPath =
-      file === "index.html" ? "/Digitalizing-for-Cafes/" : `/Digitalizing-for-Cafes/${file}`;
+    const expectedPath = `/Digitalizing-for-Cafes/${file.replace(/index\.html$/, "")}`;
     expect(new URL(await page.locator('link[rel="canonical"]').getAttribute("href")).pathname).toBe(
       expectedPath,
     );
     expect(await page.locator('meta[property="og:url"]').getAttribute("content")).toBe(
       await page.locator('link[rel="canonical"]').getAttribute("href"),
     );
+    await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(3);
     expect((await request.get("og-image.webp")).ok()).toBe(true);
     const links = await page
       .locator("a[href]")
@@ -80,13 +96,19 @@ for (const file of pages) {
       }
     }
     const live = Boolean(await page.locator("form").getAttribute("data-endpoint"));
-    await page.locator("#phone").fill("+44 7700 900123");
+    await page.locator("#phone").fill(russian ? "+7 900 000-00-00" : "+44 7700 900123");
     await page.locator("#email").fill("alex@example.com");
     await page.locator("#name").fill("Alex Smith");
     await page.locator(".form__checkmark").click();
     await page.locator(".form__submit").click();
     await expect(page.getByRole("status")).toContainText(
-      live ? "has been sent" : "has not been sent or stored",
+      russian
+        ? live
+          ? "Заявка отправлена"
+          : "никуда не отправлена"
+        : live
+          ? "has been sent"
+          : "has not been sent or stored",
     );
     await page.locator("#phone").fill("123");
     if (live) {
@@ -126,7 +148,7 @@ for (const file of pages) {
 
 test("mobile menu and plan tabs support keyboard navigation", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 850 });
-  await page.goto("plans.html");
+  await page.goto("en/plans.html");
   const menu = page.getByRole("button", { name: "Open menu" });
   await expect(page.locator("#overlay")).toHaveJSProperty("inert", true);
   await menu.click();
@@ -158,6 +180,7 @@ test("generated SEO files use published URLs", async ({ request }) => {
   expect(sitemap.ok()).toBe(true);
   const body = await sitemap.text();
   expect(body).toContain("https://ikatenev.github.io/Digitalizing-for-Cafes/plans.html");
+  expect(body).toContain("https://ikatenev.github.io/Digitalizing-for-Cafes/en/plans.html");
   expect(body).not.toContain("%VITE_");
   expect(await (await request.get("robots.txt")).text()).toContain(
     "Sitemap: https://ikatenev.github.io/Digitalizing-for-Cafes/sitemap.xml",
@@ -167,7 +190,7 @@ test("generated SEO files use published URLs", async ({ request }) => {
 test("live form reports delivery failures honestly and accepts confirmed delivery", async ({
   page,
 }) => {
-  await page.route("**/index.html", async (route) => {
+  await page.route("**/en/index.html", async (route) => {
     const response = await route.fetch();
     const body = (await response.text()).replace(
       /data-endpoint(?:="[^"]*")?/,
@@ -192,7 +215,7 @@ test("live form reports delivery failures honestly and accepts confirmed deliver
       }),
     });
   });
-  await page.goto("index.html");
+  await page.goto("en/index.html");
   await page.locator("#phone").fill("07700 900123");
   await page.locator("#email").fill("alex@example.com");
   await page.locator("#name").fill("Alex Smith");

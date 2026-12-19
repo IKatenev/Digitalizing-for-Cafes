@@ -14,3 +14,21 @@
   font-display: swap;
   src: url("../../assets/fonts/tthoves-latin-medium.woff2") format("woff2");
 }
+
+@font-face {
+  font-family: "TT Hoves";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/tthoves-cyrillic-regular.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+2116;
+}
+
+@font-face {
+  font-family: "TT Hoves";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../assets/fonts/tthoves-cyrillic-medium.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+2116;
+}

@@ -44,6 +44,16 @@ test("UK phone formats normalise consistently", () => {
   }
 });
 
+test("Russian phone formats normalise only for the Russian locale", () => {
+  for (const phone of ["+7 900 000-00-00", "8 (900) 000-00-00", "79000000000"]) {
+    assert.equal(normalisePhone(phone, "ru"), "+79000000000");
+    assert.equal(normalisePhone(phone), "");
+  }
+  for (const phone of ["07700 900123", "+7 900 000", "++7 900 000-00-00"]) {
+    assert.equal(normalisePhone(phone, "ru"), "");
+  }
+});
+
 test("delivery uses backend secrets and plain text and waits for Telegram", async () => {
   let calls = 0;
   const handler = createHandler(async (url, options) => {

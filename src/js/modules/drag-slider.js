@@ -1,3 +1,5 @@
+import messages from "./messages.js";
+
 function createDragSlider(selector, label) {
   const slider = document.querySelector(selector);
   if (!slider) {
@@ -55,11 +57,11 @@ function createDragSlider(selector, label) {
 
 export function initDragSliders() {
   const sliders = [
-    [".retail-types__cards", "Business types"],
-    [".testimonials-features__cards", "Why choose Absolut POS"],
-    [".how-to-start__cards", "Getting started"],
-    [".acquiring__cards", "Payment options"],
-    [".plans-features__cards", "Included features"],
+    [".retail-types__cards", messages.sliders.businessTypes],
+    [".testimonials-features__cards", messages.sliders.whyUs],
+    [".how-to-start__cards", messages.sliders.gettingStarted],
+    [".acquiring__cards", messages.sliders.payments],
+    [".plans-features__cards", messages.sliders.features],
   ];
   sliders.forEach(([selector, label]) => createDragSlider(selector, label));
 }

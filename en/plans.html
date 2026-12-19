@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <include src="../partials/head.html" />
+  </head>
+
+  <body>
+    <!-- Skip-link for accessibility -->
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <div class="page-top-bg" aria-hidden="true"></div>
+
+    <include src="../partials/en/header.html" />
+
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__label">FOR RESTAURANTS, CAFÉS, BARS AND RETAIL</p>
+          <h1 class="hero__title">Compare our plans</h1>
+          <p class="hero__subtitle">
+            Simple monthly subscriptions with no hidden fees or conditions.
+          </p>
+          <div class="hero__actions">
+            <a href="#enquiry" class="btn">Try for free</a>
+            <a href="#enquiry" class="hero__link">Contact us</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="hero-divider" aria-hidden="true"></div>
+
+      <include src="../partials/en/pricing.html" />
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <section class="pricing-comparasion" id="comparison" aria-label="Plan comparison">
+        <div class="pricing-comparasion__inner">
+          <h2 class="pricing-comparasion__title">Compare plans</h2>
+
+          <h3 class="pricing-comparasion__section-title">
+            Key <br />
+            features
+          </h3>
+
+          <!-- Mobile Tabs -->
+          <div class="pricing-comparasion__tabs" role="tablist" aria-label="Choose a plan">
+            <button
+              class="pricing-comparasion__tab pricing-comparasion__tab--active"
+              data-tab="basic"
+              id="tab-basic"
+              tabindex="0"
+              role="tab"
+              aria-selected="true"
+              aria-controls="column-basic"
+            >
+              Basic
+            </button>
+            <button
+              class="pricing-comparasion__tab"
+              data-tab="plus"
+              id="tab-plus"
+              tabindex="-1"
+              role="tab"
+              aria-selected="false"
+              aria-controls="column-plus"
+            >
+              Plus
+            </button>
+            <button
+              class="pricing-comparasion__tab"
+              data-tab="business"
+              id="tab-business"
+              tabindex="-1"
+              role="tab"
+              aria-selected="false"
+              aria-controls="column-business"
+            >
+              Business
+            </button>
+          </div>
+
+          <!-- Pricing Grid -->
+          <div class="pricing-comparasion__grid">
+            <!-- Column 0: Headers -->
+            <div class="pricing-comparasion__column pricing-comparasion__column--headers">
+              <h3 class="pricing-comparasion__plan-name" aria-hidden="true">Feature</h3>
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Free trial</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Catalogue</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Technical support</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Team size</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Analytics</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Stocktaking</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Marketing</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Loyalty</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 1: Basic -->
+            <div
+              class="pricing-comparasion__column pricing-comparasion__column--basic"
+              id="column-basic"
+              data-column="basic"
+              role="tabpanel"
+              aria-labelledby="plan-basic"
+              tabindex="0"
+            >
+              <h3 class="pricing-comparasion__plan-name" id="plan-basic">Basic</h3>
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Free trial</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Catalogue</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__value">12/7</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Team size</span>
+                  <span class="pricing-comparasion__value">3 employees</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--cross"
+                    >✕</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    1 device</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--cross"
+                    >✕</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--cross"
+                    >✕</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Analytics</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 2: Plus -->
+            <div
+              class="pricing-comparasion__column pricing-comparasion__column--plus"
+              id="column-plus"
+              data-column="plus"
+              role="tabpanel"
+              aria-labelledby="plan-plus"
+              tabindex="0"
+            >
+              <h3 class="pricing-comparasion__plan-name" id="plan-plus">Plus</h3>
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Free trial</span>
+                  <span class="pricing-comparasion__value">30 days</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Catalogue</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__value">12/7</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Team size</span>
+                  <span class="pricing-comparasion__value">5 employees</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                    1 device</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    3 devices</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    £29.90 each</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    £7.90 each</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Analytics</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 3: Business -->
+            <div
+              class="pricing-comparasion__column pricing-comparasion__column--business"
+              id="column-business"
+              data-column="business"
+              role="tabpanel"
+              aria-labelledby="plan-business"
+              tabindex="0"
+            >
+              <h3 class="pricing-comparasion__plan-name" id="plan-business">Business</h3>
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Free trial</span>
+                  <span class="pricing-comparasion__value">30 days</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Catalogue</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__value">12/7</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Team size</span>
+                  <span class="pricing-comparasion__value">Unlimited</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    5+ devices</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    10+ devices</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    £29.90 each</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    £7.90 each</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Analytics</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Orders</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Included"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                  /></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <section class="plans-features">
+        <div class="plans-features__inner">
+          <h2 class="plans-features__title">Included in every plan</h2>
+          <div class="plans-features__cards">
+            <article class="plans-features__card">
+              <div class="plans-features__card-icon plans-features__card-icon--green">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/src/assets/icons/support.svg"
+                  alt=""
+                  aria-hidden="true"
+                  width="35"
+                  height="38"
+                />
+              </div>
+              <h3 class="plans-features__card-title">Customer support</h3>
+              <p class="plans-features__card-desc">
+                Get quick answers to your questions<br />and help when you need it
+              </p>
+            </article>
+            <article class="plans-features__card">
+              <div class="plans-features__card-icon plans-features__card-icon--purple">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/src/assets/icons/offline.svg"
+                  alt=""
+                  aria-hidden="true"
+                  width="39"
+                  height="39"
+                />
+              </div>
+              <h3 class="plans-features__card-title">Offline mode</h3>
+              <p class="plans-features__card-desc">
+                Keep selling when your internet connection drops. Stay productive during busy
+                periods when every minute counts.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="cta__inner">
+          <div class="cta__content">
+            <div class="cta__decor cta__decor--1" aria-hidden="true"></div>
+            <div class="cta__decor cta__decor--2" aria-hidden="true"></div>
+            <div class="cta__text">
+              <h2 class="cta__title cta__title--plans">Let us help you <br />choose a plan</h2>
+              <p class="cta__desc">
+                Explore every feature <br />
+                with a 30-day trial, <br />
+                for free
+              </p>
+            </div>
+
+            <a href="#enquiry" class="cta__btn-tablet btn btn--white">Try Absolut POS</a>
+          </div>
+        </div>
+      </section>
+
+      <include src="../partials/en/form.html" />
+    </main>
+
+    <include src="../partials/en/footer.html" />
+  </body>
+</html>

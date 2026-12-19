@@ -1,0 +1,58 @@
+<header class="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo" aria-label="Absolut POS home">
+      <picture>
+        <source
+          srcset="/src/assets/icons/logo-mobile.svg"
+          media="(max-width: 768px)"
+          width="87"
+          height="32"
+        />
+        <img src="/src/assets/icons/logo.svg" alt="Absolut POS" width="175" height="36" />
+      </picture>
+    </a>
+    <div class="header__overlay" id="overlay">
+      <nav class="header__nav" id="main-nav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html#product" class="header__nav-link">Overview</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="index.html#business-types" class="header__nav-link">Businesses</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="pricing.html#hardware" class="header__nav-link">Hardware</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="pricing.html" class="header__nav-link">Pricing</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="plans.html" class="header__nav-link">Compare plans</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header__buttons">
+      <a
+        href="{{languageHref}}"
+        class="header__lang"
+        hreflang="ru"
+        lang="ru"
+        aria-label="RU, русская версия"
+        >RU</a
+      >
+      <a href="#enquiry" class="header__free-start-btn btn btn--white">Try the demo</a>
+    </div>
+    <button
+      class="header__burger-button burger-button visible-laptop"
+      id="burger-btn"
+      type="button"
+      aria-controls="overlay"
+      aria-label="Open menu"
+      aria-expanded="false"
+    >
+      <span class="burger-button__line" aria-hidden="true"></span>
+      <span class="burger-button__line" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

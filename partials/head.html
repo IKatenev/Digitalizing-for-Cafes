@@ -9,7 +9,8 @@
 <meta property="og:title" content="{{pageTitle}}" />
 <meta property="og:description" content="{{description}}" />
 <meta property="og:type" content="website" />
-<meta property="og:locale" content="en_GB" />
+<meta property="og:locale" content="{{locale}}" />
+<meta property="og:locale:alternate" content="{{alternateLocale}}" />
 <meta property="og:url" content="{{canonical}}" />
 <meta property="og:image" content="{{socialImage}}" />
 <meta property="og:image:alt" content="{{pageTitle}}" />
@@ -24,6 +25,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="canonical" href="{{canonical}}" />
+<link rel="alternate" hreflang="en" href="{{englishUrl}}" />
+<link rel="alternate" hreflang="ru" href="{{russianUrl}}" />
+<link rel="alternate" hreflang="x-default" href="{{russianUrl}}" />
 
 <!-- Font preloads -->
 <link
@@ -41,6 +45,7 @@
   crossorigin="anonymous"
 />
 
-<!-- Main JS -->
+<!-- Styles and scripts -->
+<link rel="stylesheet" href="/src/scss/main.scss" />
 <link rel="stylesheet" href="{{pageStyles}}" />
 <script type="module" src="/src/js/main.js"></script>

@@ -34,6 +34,10 @@
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
     }
 
+    &:lang(ru) {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    }
+
     @include mobile {
       grid-template-columns: 1fr;
     }

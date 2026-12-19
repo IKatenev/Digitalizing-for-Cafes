@@ -59,6 +59,10 @@
 
     @include mobile {
       font-size: rem(56);
+
+      &:lang(ru) {
+        font-size: clamp(2.5rem, 14vw, 3.5rem);
+      }
     }
   }
 

@@ -1,49 +1,48 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <include src="partials/head.html" />
+    <include src="partials/ru/font-preloads.html" />
   </head>
 
   <body>
-    <!-- Skip-link for accessibility -->
-    <a href="#main" class="skip-link">Skip to content</a>
+    <a href="#main" class="skip-link">Перейти к содержанию</a>
 
     <div class="page-top-bg" aria-hidden="true"></div>
 
-    <include src="partials/header.html" />
+    <include src="partials/ru/header.html" />
 
     <main id="main" tabindex="-1">
       <section class="hero">
         <div class="hero__content">
-          <p class="hero__label">FOR RESTAURANTS, CAFÉS, BARS AND RETAIL</p>
-          <h1 class="hero__title">Compare our plans</h1>
+          <p class="hero__label">Для ресторанов, кафе, баров и магазинов</p>
+          <h1 class="hero__title">Сравните наши тарифы</h1>
           <p class="hero__subtitle">
-            Simple monthly subscriptions with no hidden fees or conditions.
+            Понятная ежемесячная подписка без скрытых платежей и условий.
           </p>
           <div class="hero__actions">
-            <a href="#enquiry" class="btn">Try for free</a>
-            <a href="#enquiry" class="hero__link">Contact us</a>
+            <a href="#enquiry" class="btn">Попробовать бесплатно</a>
+            <a href="#enquiry" class="hero__link">Связаться с нами</a>
           </div>
         </div>
       </section>
 
       <div class="hero-divider" aria-hidden="true"></div>
 
-      <include src="partials/pricing.html" />
+      <include src="partials/ru/pricing.html" />
 
       <div class="divider" aria-hidden="true"></div>
 
-      <section class="pricing-comparasion" id="comparison" aria-label="Plan comparison">
+      <section class="pricing-comparasion" id="comparison" aria-label="Сравнение тарифов">
         <div class="pricing-comparasion__inner">
-          <h2 class="pricing-comparasion__title">Compare plans</h2>
+          <h2 class="pricing-comparasion__title">Сравните тарифы</h2>
 
           <h3 class="pricing-comparasion__section-title">
-            Key <br />
-            features
+            Основные <br />
+            характеристики
           </h3>
 
-          <!-- Mobile Tabs -->
-          <div class="pricing-comparasion__tabs" role="tablist" aria-label="Choose a plan">
+          <div class="pricing-comparasion__tabs" role="tablist" aria-label="Выберите тариф">
             <button
               class="pricing-comparasion__tab pricing-comparasion__tab--active"
               data-tab="basic"
@@ -53,7 +52,7 @@
               aria-selected="true"
               aria-controls="column-basic"
             >
-              Basic
+              Базовый
             </button>
             <button
               class="pricing-comparasion__tab"
@@ -64,7 +63,7 @@
               aria-selected="false"
               aria-controls="column-plus"
             >
-              Plus
+              Плюс
             </button>
             <button
               class="pricing-comparasion__tab"
@@ -75,87 +74,84 @@
               aria-selected="false"
               aria-controls="column-business"
             >
-              Business
+              Бизнес
             </button>
           </div>
 
-          <!-- Pricing Grid -->
           <div class="pricing-comparasion__grid">
-            <!-- Column 0: Headers -->
             <div class="pricing-comparasion__column pricing-comparasion__column--headers">
-              <h3 class="pricing-comparasion__plan-name" aria-hidden="true">Feature</h3>
+              <h3 class="pricing-comparasion__plan-name" aria-hidden="true">Функция</h3>
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Основные характеристики</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Free trial</span>
+                  <span class="pricing-comparasion__label">Пробный период</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Catalogue</span>
+                  <span class="pricing-comparasion__label">Каталог</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__label">Техподдержка</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Team size</span>
+                  <span class="pricing-comparasion__label">Сотрудники</span>
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Устройства в тарифе</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
-                </div>
-              </div>
-
-              <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
-
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
-                </div>
-
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Дополнительные устройства</h3>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Analytics</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Возможности</h3>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Аналитика</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span class="pricing-comparasion__label">Инвентаризация</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span class="pricing-comparasion__label">Маркетинг</span>
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Лояльность</span>
                 </div>
               </div>
             </div>
 
-            <!-- Column 1: Basic -->
             <div
               class="pricing-comparasion__column pricing-comparasion__column--basic"
               id="column-basic"
@@ -164,72 +160,72 @@
               aria-labelledby="plan-basic"
               tabindex="0"
             >
-              <h3 class="pricing-comparasion__plan-name" id="plan-basic">Basic</h3>
+              <h3 class="pricing-comparasion__plan-name" id="plan-basic">Базовый</h3>
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Основные характеристики</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Free trial</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Пробный период</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Catalogue</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Каталог</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__label">Техподдержка</span>
                   <span class="pricing-comparasion__value">12/7</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Team size</span>
-                  <span class="pricing-comparasion__value">3 employees</span>
+                  <span class="pricing-comparasion__label">Сотрудники</span>
+                  <span class="pricing-comparasion__value">3 сотрудника</span>
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Устройства в тарифе</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--cross"
                     >✕</span
                   >
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
                       height="16"
                     />
-                    1 device</span
+                    1 устройство</span
                   >
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Дополнительные устройства</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--cross"
                     >✕</span
                   >
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--cross"
                     >✕</span
                   >
@@ -237,17 +233,17 @@
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Возможности</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Analytics</span>
+                  <span class="pricing-comparasion__label">Аналитика</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -256,15 +252,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -273,15 +269,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span class="pricing-comparasion__label">Инвентаризация</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -290,15 +286,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span class="pricing-comparasion__label">Маркетинг</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -307,15 +303,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span class="pricing-comparasion__label">Лояльность</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -325,7 +321,6 @@
               </div>
             </div>
 
-            <!-- Column 2: Plus -->
             <div
               class="pricing-comparasion__column pricing-comparasion__column--plus"
               id="column-plus"
@@ -334,130 +329,130 @@
               aria-labelledby="plan-plus"
               tabindex="0"
             >
-              <h3 class="pricing-comparasion__plan-name" id="plan-plus">Plus</h3>
+              <h3 class="pricing-comparasion__plan-name" id="plan-plus">Плюс</h3>
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Основные характеристики</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Free trial</span>
-                  <span class="pricing-comparasion__value">30 days</span>
+                  <span class="pricing-comparasion__label">Пробный период</span>
+                  <span class="pricing-comparasion__value">30 дней</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Catalogue</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Каталог</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__label">Техподдержка</span>
                   <span class="pricing-comparasion__value">12/7</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Team size</span>
-                  <span class="pricing-comparasion__value">5 employees</span>
+                  <span class="pricing-comparasion__label">Сотрудники</span>
+                  <span class="pricing-comparasion__value">5 сотрудников</span>
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Устройства в тарифе</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                     />
-                    1 device</span
+                    1 устройство</span
                   >
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
                       height="16"
                     />
-                    3 devices</span
-                  >
-                </div>
-              </div>
-
-              <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
-                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
-                    ><img
-                      loading="lazy"
-                      decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
-                      alt=""
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                    />
-                    £29.90 each</span
-                  >
-                </div>
-
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
-                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
-                    ><img
-                      loading="lazy"
-                      decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
-                      alt=""
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                    />
-                    £7.90 each</span
+                    3 устройства</span
                   >
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Дополнительные устройства</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Analytics</span>
-                  <span
-                    class="pricing-comparasion__value pricing-comparasion__value--check"
-                    role="img"
-                    aria-label="Included"
+                  <span class="pricing-comparasion__label">Планшет</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    2&nbsp;990&nbsp;₽ за шт.</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Смартфон</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    790&nbsp;₽ за шт.</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Возможности</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Аналитика</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Включено"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                   /></span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -466,15 +461,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span class="pricing-comparasion__label">Инвентаризация</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -483,15 +478,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span class="pricing-comparasion__label">Маркетинг</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -500,15 +495,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span class="pricing-comparasion__label">Лояльность</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -518,7 +513,6 @@
               </div>
             </div>
 
-            <!-- Column 3: Business -->
             <div
               class="pricing-comparasion__column pricing-comparasion__column--business"
               id="column-business"
@@ -527,117 +521,117 @@
               aria-labelledby="plan-business"
               tabindex="0"
             >
-              <h3 class="pricing-comparasion__plan-name" id="plan-business">Business</h3>
+              <h3 class="pricing-comparasion__plan-name" id="plan-business">Бизнес</h3>
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Key features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Основные характеристики</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Free trial</span>
-                  <span class="pricing-comparasion__value">30 days</span>
+                  <span class="pricing-comparasion__label">Пробный период</span>
+                  <span class="pricing-comparasion__value">30 дней</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Catalogue</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Каталог</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Technical support</span>
+                  <span class="pricing-comparasion__label">Техподдержка</span>
                   <span class="pricing-comparasion__value">12/7</span>
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Team size</span>
-                  <span class="pricing-comparasion__value">Unlimited</span>
+                  <span class="pricing-comparasion__label">Сотрудники</span>
+                  <span class="pricing-comparasion__value">Без ограничений</span>
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Included devices</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Устройства в тарифе</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
+                  <span class="pricing-comparasion__label">Планшет</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
                       height="16"
                     />
-                    5+ devices</span
+                    от 5 устройств</span
                   >
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
+                  <span class="pricing-comparasion__label">Смартфон</span>
                   <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
                       height="16"
                     />
-                    10+ devices</span
-                  >
-                </div>
-              </div>
-
-              <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Additional devices</h3>
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Tablet</span>
-                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
-                    ><img
-                      loading="lazy"
-                      decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
-                      alt=""
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                    />
-                    £29.90 each</span
-                  >
-                </div>
-
-                <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Smartphone</span>
-                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
-                    ><img
-                      loading="lazy"
-                      decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
-                      alt=""
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                    />
-                    £7.90 each</span
+                    от 10 устройств</span
                   >
                 </div>
               </div>
 
               <div class="pricing-comparasion__section">
-                <h3 class="pricing-comparasion__section-title--inner">Features</h3>
+                <h3 class="pricing-comparasion__section-title--inner">Дополнительные устройства</h3>
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Analytics</span>
-                  <span
-                    class="pricing-comparasion__value pricing-comparasion__value--check"
-                    role="img"
-                    aria-label="Included"
+                  <span class="pricing-comparasion__label">Планшет</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    2&nbsp;990&nbsp;₽ за шт.</span
+                  >
+                </div>
+
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Смартфон</span>
+                  <span class="pricing-comparasion__value pricing-comparasion__value--check"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
+                      alt=""
+                      aria-hidden="true"
+                      width="16"
+                      height="16"
+                    />
+                    790&nbsp;₽ за шт.</span
+                  >
+                </div>
+              </div>
+
+              <div class="pricing-comparasion__section">
+                <h3 class="pricing-comparasion__section-title--inner">Возможности</h3>
+                <div class="pricing-comparasion__row">
+                  <span class="pricing-comparasion__label">Аналитика</span>
+                  <span
+                    class="pricing-comparasion__value pricing-comparasion__value--check"
+                    role="img"
+                    aria-label="Включено"
+                    ><img
+                      loading="lazy"
+                      decoding="async"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -646,15 +640,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Orders</span>
+                  <span class="pricing-comparasion__label">Заказы</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -663,15 +657,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Stocktaking</span>
+                  <span class="pricing-comparasion__label">Инвентаризация</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -680,15 +674,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Marketing</span>
+                  <span class="pricing-comparasion__label">Маркетинг</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -697,15 +691,15 @@
                 </div>
 
                 <div class="pricing-comparasion__row">
-                  <span class="pricing-comparasion__label">Loyalty</span>
+                  <span class="pricing-comparasion__label">Лояльность</span>
                   <span
                     class="pricing-comparasion__value pricing-comparasion__value--check"
                     role="img"
-                    aria-label="Included"
+                    aria-label="Включено"
                     ><img
                       loading="lazy"
                       decoding="async"
-                      src="src/assets/icons/checkmark-icon.svg"
+                      src="/src/assets/icons/checkmark-icon.svg"
                       alt=""
                       aria-hidden="true"
                       width="16"
@@ -722,7 +716,7 @@
 
       <section class="plans-features">
         <div class="plans-features__inner">
-          <h2 class="plans-features__title">Included in every plan</h2>
+          <h2 class="plans-features__title">Есть в каждом тарифе</h2>
           <div class="plans-features__cards">
             <article class="plans-features__card">
               <div class="plans-features__card-icon plans-features__card-icon--green">
@@ -736,9 +730,9 @@
                   height="38"
                 />
               </div>
-              <h3 class="plans-features__card-title">Customer support</h3>
+              <h3 class="plans-features__card-title">Служба поддержки</h3>
               <p class="plans-features__card-desc">
-                Get quick answers to your questions<br />and help when you need it
+                Быстро ответим на вопросы<br />и поможем, когда потребуется
               </p>
             </article>
             <article class="plans-features__card">
@@ -753,10 +747,9 @@
                   height="39"
                 />
               </div>
-              <h3 class="plans-features__card-title">Offline mode</h3>
+              <h3 class="plans-features__card-title">Офлайн-режим</h3>
               <p class="plans-features__card-desc">
-                Keep selling when your internet connection drops. Stay productive during busy
-                periods when every minute counts.
+                Продолжайте продавать, даже если пропал интернет. В часы пик работа не остановится.
               </p>
             </article>
           </div>
@@ -769,22 +762,22 @@
             <div class="cta__decor cta__decor--1" aria-hidden="true"></div>
             <div class="cta__decor cta__decor--2" aria-hidden="true"></div>
             <div class="cta__text">
-              <h2 class="cta__title cta__title--plans">Let us help you <br />choose a plan</h2>
+              <h2 class="cta__title cta__title--plans">Поможем <br />выбрать тариф</h2>
               <p class="cta__desc">
-                Explore every feature <br />
-                with a 30-day trial, <br />
-                for free
+                Все функции системы <br />
+                на 30 дней <br />
+                бесплатно
               </p>
             </div>
 
-            <a href="#enquiry" class="cta__btn-tablet btn btn--white">Try Absolut POS</a>
+            <a href="#enquiry" class="cta__btn-tablet btn btn--white">Попробовать Absolut POS</a>
           </div>
         </div>
       </section>
 
-      <include src="partials/form.html" />
+      <include src="partials/ru/form.html" />
     </main>
 
-    <include src="partials/footer.html" />
+    <include src="partials/ru/footer.html" />
   </body>
 </html>

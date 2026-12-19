@@ -1,3 +1,5 @@
+import messages, { locale } from "./messages.js";
+
 class FormHandler {
   constructor(formElement) {
     this.form = formElement;
@@ -40,7 +42,10 @@ class FormHandler {
     if (input.name === "phone") {
       const compact = value.replace(/[\s().-]/g, "");
       const national = compact.replace(/^(?:\+44|0044)(?:0)?/, "0");
-      valid = /^0[12378]\d{8,9}$/.test(national);
+      valid =
+        locale === "ru"
+          ? /^(?:\+7|7|8)[3489]\d{9}$/.test(compact)
+          : /^0[12378]\d{8,9}$/.test(national);
     } else if (input.name === "email") {
       valid = value.length > 0 && input.validity.valid;
     }
@@ -73,24 +78,18 @@ class FormHandler {
     const invalidFields = fields.filter((input) => !this.validateField(input));
 
     if (invalidFields.length) {
-      this.showFormMessage(
-        "error",
-        "Please enter your name, a valid email address and a UK phone number, such as 07700 900123 or +44 7700 900123.",
-      );
+      this.showFormMessage("error", messages.form.invalid);
       invalidFields[0].focus();
       return;
     }
 
     if (!this.form.elements.namedItem("agreement").checked) {
-      this.showFormMessage("error", "Please tick the privacy acknowledgement.");
+      this.showFormMessage("error", messages.form.agreement);
       return;
     }
 
     if (!this.endpoint) {
-      this.showFormMessage(
-        "success",
-        "Your details are valid. This is a demo: your enquiry has not been sent or stored.",
-      );
+      this.showFormMessage("success", messages.form.demo);
       return;
     }
     this.submitting = true;
@@ -103,23 +102,23 @@ class FormHandler {
       const response = await fetch(this.endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, agreement: true, website: "" }),
+        body: JSON.stringify({ ...data, agreement: true, website: "", locale }),
         signal: AbortSignal.timeout(12000),
         credentials: "omit",
       });
       const result = await response.json();
+      const { responses, undelivered } = messages.form;
+      const message = responses ? responses[response.status] : result.message;
       if (!response.ok || result.success !== true) {
-        throw new Error(
-          result.message || "Your enquiry could not be delivered. Please try again later.",
-        );
+        throw new Error(message || undelivered);
       }
-      this.showFormMessage("success", result.message);
+      this.showFormMessage("success", message);
       this.form.reset();
     } catch (error) {
       this.showFormMessage(
         "error",
         error instanceof TypeError || error.name === "TimeoutError"
-          ? "Unable to reach the enquiry service. Please try again later."
+          ? messages.form.unreachable
           : error.message,
       );
     } finally {
